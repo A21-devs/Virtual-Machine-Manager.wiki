@@ -1,0 +1,35 @@
+Hardware can only be changed while the VM is off. If you have unsaved edits, Power on is blocked until you save or discard them, so a VM never starts with half-applied settings.
+
+## General
+| Setting | What it does |
+|---|---|
+| Name | Shown in the library. Also the base name of the disk file |
+| Guest OS | Linux, Windows or Other. Used for defaults and the icon |
+
+## Processors and memory
+| Setting | Advice |
+|---|---|
+| Processor cores | Up to the number of threads on your PC. Half is a safe default |
+| Memory | Leave a few GB for Windows itself. 4 GB is enough for most Linux desktops, 8 GB for Windows 11 |
+
+## Storage
+| Setting | Advice |
+|---|---|
+| Disk size | Only used when the disk file is first created. It's a qcow2 file that grows as needed |
+| Disk controller | **VirtIO** is fastest. Keep **IDE** for a guest that was installed on IDE, switching can stop it from booting. Windows needs VirtIO drivers to use a VirtIO disk |
+| CD/DVD | An ISO from your ISOs folder, and whether to boot from it first |
+
+## Display and network
+| Setting | What it does |
+|---|---|
+| Graphics adapter | The virtual GPU. QXL or virtio work well for Linux, standard VGA is the most compatible |
+| Window backend | How QEMU draws the VM window: SDL, GTK, or auto. Try the other one if the window misbehaves |
+| Network | **NAT**: the VM gets internet through your PC and can't be reached from your network. **None**: no network |
+| Network adapter | The virtual network card. virtio-net is fastest, e1000 works in almost every guest without drivers |
+
+## Advanced
+| Setting | What it does |
+|---|---|
+| Firmware | BIOS or UEFI. Windows 11 needs UEFI. Don't switch it after installing |
+| Acceleration | Auto uses WHPX when it's available and falls back to TCG. Force TCG only to work around a guest that crashes under WHPX |
+| Extra QEMU arguments | Added to the end of the QEMU command line, for things the form doesn't cover |
