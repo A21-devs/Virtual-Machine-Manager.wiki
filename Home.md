@@ -1,0 +1,1 @@
+Welcome to the Virtual Machine Manager wiki.
