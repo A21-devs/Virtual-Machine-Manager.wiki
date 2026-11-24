@@ -10,10 +10,9 @@ Under WHPX, QEMU can't save a running guest's memory itself, so the guest hibern
 
 Profiles are named moments you can go back to, like "clean install" or "tools set up". Each one has a screenshot, a date and an optional note.
 
-**Saving one:** open the **Profiles** tab, type a name, click **Save profile**.
+**Saving one:** with the VM running, open the **Profiles** tab, type a name, click **Save profile**.
 
-- **VM running:** everything that's open is kept. The VM closes for a moment while it saves (that's the guest hibernating), then starts again so you can keep working. These show "everything that was open".
-- **VM off:** only the disk is kept, and launching it boots fresh from that disk. These show "disk only, boots fresh" and work with any guest.
+Everything that's open is kept. The VM closes for a moment while it saves (that's the guest hibernating), then starts again so you can keep working. Profiles of a powered-off VM, which would keep just the disk and work with any guest, are coming in [#17](https://github.com/A21-devs/Virtual-Machine-Manager/issues/17).
 
 **Going back:** click **Launch** on a profile. If the VM is on, the app asks first, turns it off, rolls the disk back to the profile and starts it. Anything not saved in a profile is lost, so take a profile first if you want to keep the current state too.
 

@@ -12,8 +12,11 @@ Welcome to the **Virtual Machine Manager** wiki. It's a free app for running vir
 - [[Guest setup for profiles]]: the one-time command that lets Linux guests keep open apps
 - [[Where files live]]: the VMs folder, disks, logs, and backing things up
 
+## Where it's going
+- [[Roadmap]]: shipped, next, and ideas
+
 ## When something's wrong
 - [[Troubleshooting]]
 - [[FAQ]]
 
-Found a mistake in the wiki or the app? [Open an issue](https://github.com/A21-devs/Virtual-Machine-Manager/issues/new).
+Questions go in [Discussions](https://github.com/A21-devs/Virtual-Machine-Manager/discussions). Found a mistake in the wiki or the app? [Open an issue](https://github.com/A21-devs/Virtual-Machine-Manager/issues/new/choose).

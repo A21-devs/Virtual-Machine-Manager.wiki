@@ -13,5 +13,7 @@
 **Help**
 - [[Troubleshooting]]
 - [[FAQ]]
+- [[Roadmap]]
+- [Discussions](https://github.com/A21-devs/Virtual-Machine-Manager/discussions)
 
 [Download](https://github.com/A21-devs/Virtual-Machine-Manager/releases/latest)
