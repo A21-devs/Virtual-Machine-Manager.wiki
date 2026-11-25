@@ -2,7 +2,16 @@ This walks through installing a Linux distro. Windows guests work the same way.
 
 ## 1. Get an ISO
 
-Download an installer image (Kali, Ubuntu, Linux Mint...) and put the `.iso` file in `%USERPROFILE%\VMs\ISOs`. The app lists every ISO in that folder.
+Download an installer image (Kali, Ubuntu, Linux Mint...) and put the `.iso` file in `%USERPROFILE%\VMs\ISOs`. The app lists every ISO in that folder, and picks up new ones while it's open, no restart needed.
+
+### Or drag it onto the window
+
+You can also drag an `.iso` from Explorer (your Downloads folder, a USB stick, anywhere) onto the app window. It asks what to do with it:
+
+- **Copy to ISOs folder**: makes a copy, so the VM keeps working if the original is moved or deleted. Big ISOs take a minute. If an ISO with the same name and size is already there, that one is used instead of copying again.
+- **Use it where it is**: no copy, the VM points at the file in its current place. If you move or delete it later, the VM shows the ISO as missing.
+
+Either way a new VM opens on the Hardware tab with the ISO already in the CD/DVD drive and set to boot first, so you can skip to filling in the rest below.
 
 ## 2. Create the VM
 
