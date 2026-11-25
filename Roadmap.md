@@ -4,6 +4,12 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.2.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.2.0)** (November 2026)
+- Auto-start chosen VMs when the app opens, optionally resuming their save state
+- New ISOs show up without a restart, drag and drop an ISO onto the window (see [[Your first VM]])
+- Live screen preview in the Summary tab
+- CPU and memory use for running VMs
+
 **[0.1.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.1.0)** (November 2026)
 - VM library, power on / suspend / restart / shut down / force off
 - Hardware editor, locked while a VM runs
@@ -15,10 +21,7 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 Committed and being built, roughly in this order. Each one links to its issue.
 
-- [#6](https://github.com/A21-devs/Virtual-Machine-Manager/issues/6) Auto-start chosen VMs when the app opens
-- [#7](https://github.com/A21-devs/Virtual-Machine-Manager/issues/7) Pick up new ISOs automatically, drag and drop an ISO onto the window
-- [#8](https://github.com/A21-devs/Virtual-Machine-Manager/issues/8) Live screen preview in the Summary tab
-- [#9](https://github.com/A21-devs/Virtual-Machine-Manager/issues/9) CPU and memory usage for running VMs
+- [#55](https://github.com/A21-devs/Virtual-Machine-Manager/issues/55) Click the live preview to bring the VM window to the front
 - [#10](https://github.com/A21-devs/Virtual-Machine-Manager/issues/10) Port forwarding (SSH / RDP into a VM)
 - [#11](https://github.com/A21-devs/Virtual-Machine-Manager/issues/11) Linked clones
 - [#12](https://github.com/A21-devs/Virtual-Machine-Manager/issues/12) New VM wizard with OS presets
