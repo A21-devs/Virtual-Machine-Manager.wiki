@@ -29,6 +29,8 @@ Click **Save**.
 
 Click **Power on**. The VM opens in its own window. Go through the installer like on a real PC.
 
+The **Summary** tab shows a small live preview of the VM's screen while it runs. It refreshes every 2 seconds, and only while the app window is in front, so it costs nothing when you're working inside the VM.
+
 ## 4. After installing
 
 Power the VM off, open **Hardware**, and turn off booting from the CD/DVD (or clear the ISO). Otherwise it boots the installer again instead of your new system.
