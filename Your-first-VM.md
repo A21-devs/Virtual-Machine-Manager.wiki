@@ -31,6 +31,8 @@ Click **Power on**. The VM opens in its own window. Go through the installer lik
 
 The **Summary** tab shows a small live preview of the VM's screen while it runs. It refreshes every 2 seconds, and only while the app window is in front, so it costs nothing when you're working inside the VM.
 
+Under the preview you see how much CPU and memory the VM is really using, with a graph of the last two minutes. The same CPU number shows next to the VM in the library on the left. CPU is a share of your whole PC, so a VM using one of 8 cores flat out shows about 12%.
+
 ## 4. After installing
 
 Power the VM off, open **Hardware**, and turn off booting from the CD/DVD (or clear the ISO). Otherwise it boots the installer again instead of your new system.
