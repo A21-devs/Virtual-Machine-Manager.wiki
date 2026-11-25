@@ -14,4 +14,4 @@ Convert it with `qemu-img convert -O qcow2 old.vmdk new.qcow2`, put it in `VMs\d
 Under WHPX the guest has to hibernate to save its memory. See [[Save state and profiles]].
 
 **Can I help?**
-Yes. See CONTRIBUTING.md in the repo, and the issues labelled good first issue.
+Yes. See CONTRIBUTING.md in the repo, and the issues labelled [first issue](https://github.com/A21-devs/Virtual-Machine-Manager/labels/first%20issue).
