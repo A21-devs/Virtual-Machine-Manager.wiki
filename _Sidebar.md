@@ -9,6 +9,7 @@
 - [[Save state and profiles]]
 - [[Guest setup for profiles]]
 - [[Port forwarding]]
+- [[Linked clones]]
 - [[Where files live]]
 
 **Help**

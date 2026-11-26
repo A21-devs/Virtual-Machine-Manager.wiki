@@ -3,7 +3,7 @@ Everything is in `%USERPROFILE%\VMs`:
 ```
 VMs/
   vms/     one .json config per VM
-  disks/   qcow2 disk images (profiles live inside these)
+  disks/   qcow2 disk images (profiles live inside these), plus .base- files for linked clones
   ISOs/    installer images
   qemu/    QEMU binaries (optional)
   profiles/ profile details and screenshots
@@ -14,6 +14,8 @@ The status bar shows the folder. Click it to open it in Explorer.
 
 ## Backing up a VM
 Power it off, then copy its `vms\<name>.json` and `disks\<name>.qcow2`. To restore, put them back and the VM shows up in the library.
+
+A [[linked clone|Linked clones]] also needs the read-only  file its disk is built on. Back that up too, and keep it in the same folder, the disks point at it by its full path.
 
 ## VMs from the old PowerShell version
 They use the same folder and JSON format, so they show up on their own.

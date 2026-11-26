@@ -11,6 +11,7 @@ Welcome to the **Virtual Machine Manager** wiki. It's a free app for running vir
 - [[Save state and profiles]]: close a VM and come back to it, or save named moments and launch them later
 - [[Guest setup for profiles]]: the one-time command that lets Linux guests keep open apps
 - [[Port forwarding]]: SSH, RDP or a web server in the guest from your PC
+- [[Linked clones]]: copy a VM in seconds, or make a full independent copy
 - [[Where files live]]: the VMs folder, disks, logs, and backing things up
 
 ## Where it's going
