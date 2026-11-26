@@ -8,6 +8,7 @@
 **Using it**
 - [[Save state and profiles]]
 - [[Guest setup for profiles]]
+- [[Port forwarding]]
 - [[Where files live]]
 
 **Help**

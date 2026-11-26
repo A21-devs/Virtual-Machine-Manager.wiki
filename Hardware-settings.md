@@ -26,6 +26,7 @@ Hardware can only be changed while the VM is off. If you have unsaved edits, Pow
 | Window backend | How QEMU draws the VM window: SDL, GTK, or auto. Try the other one if the window misbehaves |
 | Network | **NAT**: the VM gets internet through your PC and can't be reached from your network. **None**: no network |
 | Network adapter | The virtual network card. virtio-net is fastest, e1000 works in almost every guest without drivers |
+| Port forwarding | Reach services in the guest from your PC, like SSH or RDP. Only with NAT. See [[Port forwarding]] |
 
 ## Startup
 | Setting | What it does |
