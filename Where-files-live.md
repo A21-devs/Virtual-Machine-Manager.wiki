@@ -15,7 +15,7 @@ The status bar shows the folder. Click it to open it in Explorer.
 ## Backing up a VM
 Power it off, then copy its `vms\<name>.json` and `disks\<name>.qcow2`. To restore, put them back and the VM shows up in the library.
 
-A [[linked clone|Linked clones]] also needs the read-only  file its disk is built on. Back that up too, and keep it in the same folder, the disks point at it by its full path.
+A [[linked clone|Linked clones]] also needs the read-only `.base-` file its disk is built on. Back that up too, and keep it in the same folder, the disks point at it by its full path.
 
 ## VMs from the old PowerShell version
 They use the same folder and JSON format, so they show up on their own.
