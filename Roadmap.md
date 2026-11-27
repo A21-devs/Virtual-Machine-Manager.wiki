@@ -4,6 +4,12 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.3.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.3.0)** (November 2026)
+- New VM wizard with OS presets guessed from the ISO name (see [[Your first VM]])
+- Port forwarding with presets (see [[Port forwarding]])
+- Full and linked clones (see [[Linked clones]])
+- Disk tools: see real disk usage, grow, compact (see [[Disk tools]])
+
 **[0.2.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.2.0)** (November 2026)
 - Auto-start chosen VMs when the app opens, optionally resuming their save state
 - New ISOs show up without a restart, drag and drop an ISO onto the window (see [[Your first VM]])
@@ -22,10 +28,6 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 Committed and being built, roughly in this order. Each one links to its issue.
 
 - [#55](https://github.com/A21-devs/Virtual-Machine-Manager/issues/55) Click the live preview to bring the VM window to the front
-- [#10](https://github.com/A21-devs/Virtual-Machine-Manager/issues/10) Port forwarding (SSH / RDP into a VM)
-- [#11](https://github.com/A21-devs/Virtual-Machine-Manager/issues/11) Linked clones
-- [#12](https://github.com/A21-devs/Virtual-Machine-Manager/issues/12) New VM wizard with OS presets
-- [#13](https://github.com/A21-devs/Virtual-Machine-Manager/issues/13) Disk tools: grow and compact
 - [#14](https://github.com/A21-devs/Virtual-Machine-Manager/issues/14) Settings page: data folder and QEMU location
 - [#15](https://github.com/A21-devs/Virtual-Machine-Manager/issues/15) Tray icon, VMs keep running when the window closes
 - [#16](https://github.com/A21-devs/Virtual-Machine-Manager/issues/16) Keyboard shortcuts
