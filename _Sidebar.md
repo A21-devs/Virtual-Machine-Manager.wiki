@@ -10,6 +10,7 @@
 - [[Guest setup for profiles]]
 - [[Port forwarding]]
 - [[Linked clones]]
+- [[Disk tools]]
 - [[Where files live]]
 
 **Help**
