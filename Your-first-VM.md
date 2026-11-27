@@ -11,19 +11,19 @@ You can also drag an `.iso` from Explorer (your Downloads folder, a USB stick, a
 - **Copy to ISOs folder**: makes a copy, so the VM keeps working if the original is moved or deleted. Big ISOs take a minute. If an ISO with the same name and size is already there, that one is used instead of copying again.
 - **Use it where it is**: no copy, the VM points at the file in its current place. If you move or delete it later, the VM shows the ISO as missing.
 
-Either way a new VM opens on the Hardware tab with the ISO already in the CD/DVD drive and set to boot first, so you can skip to filling in the rest below.
+Either way the new VM wizard opens with that ISO already picked, so you can skip ahead to the second step below.
 
 ## 2. Create the VM
 
-Click **New** in the toolbar. The Hardware form opens for the new VM:
+Click **New** in the toolbar. A short wizard opens:
 
-- **Name**: anything. It's also used for the disk file name
-- **Guest OS**: Linux, Windows or Other
-- **CD/DVD**: pick your ISO and leave booting from it first on
-- **Processor cores** and **Memory**: half your cores and 4-8 GB is a good start. The sliders stop at what your PC has
-- **Disk size**: the disk grows as the guest writes to it, so a big number doesn't use the space up front
+1. **Installer**: pick your ISO from the list (everything in the ISOs folder), or **Browse** for one somewhere else. You can also pick no installer and add one later.
+2. **Type**: Kali, Parrot, Linux Mint, Ubuntu, Debian, Windows 10, Windows 11 or Other. It's guessed from the ISO's file name, so usually it's already right. The type only sets the starting hardware:
+   - Linux types get virtio disk and network, which are the fastest
+   - Windows types get a SATA disk and an Intel E1000 network card, because the Windows installer can't see virtio disks without extra drivers. Windows 11 also gets UEFI
+3. **Name**: anything Windows allows in a file name. The disk file gets the same name.
 
-Click **Save**.
+Click **Create**. The VM shows up in the library with the ISO in its CD/DVD drive, set to boot first. Everything the wizard picked can be changed later on the **Hardware** tab (see [[Hardware settings]]). The disk grows as the guest writes to it, so a big disk size doesn't use the space up front.
 
 ## 3. Install the OS
 
