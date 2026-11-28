@@ -15,3 +15,6 @@ Under WHPX the guest has to hibernate to save its memory. See [[Save state and p
 
 **Can I help?**
 Yes. See CONTRIBUTING.md in the repo, and the issues labelled [first issue](https://github.com/A21-devs/Virtual-Machine-Manager/labels/first%20issue).
+
+**Does closing the window turn my VMs off?**
+Not without asking. With VMs running it asks whether to keep them running in the tray or shut them down cleanly first. You can make it remember the answer, see [[Settings]].

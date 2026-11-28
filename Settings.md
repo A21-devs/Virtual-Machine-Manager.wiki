@@ -16,3 +16,12 @@ Leave it empty and the app finds QEMU itself: first in the data folder's `qemu\`
 If QEMU is somewhere else, pick its `qemu-system-x86_64.exe`. The path is checked as you type and shows the QEMU version when it works. Save stays off while it doesn't. The new QEMU is used from the next **Power on**, no restart needed. VMs that are already running keep the QEMU they started with.
 
 If a QEMU path is set and that file later disappears, the app doesn't quietly switch to another QEMU. The status bar says QEMU is missing until you fix the path or clear it.
+
+## When I close the window with VMs running
+- **Ask every time** (the default): closing asks whether to keep the VMs running in the tray or shut them down and quit. Tick *Don't ask again* to save your answer here.
+- **Keep them running in the tray:** the window goes away, the VMs keep running. Click the tray icon to get the window back. On Windows 11 the icon may be behind the **^** next to the clock at first, drag it onto the taskbar to keep it visible.
+- **Shut them down and quit:** every guest gets the power button (like **Shut down**), paused ones are resumed first. The window goes to the tray while it waits. A guest that's still running after a minute gets a *Force off and quit* question.
+
+With no VMs running, closing the window just quits.
+
+The tray icon's menu lists running VMs with **Shut down** and **Force off** for each, and **Quit**, which asks the same question when VMs are still running.
