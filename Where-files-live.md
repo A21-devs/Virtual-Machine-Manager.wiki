@@ -1,4 +1,4 @@
-Everything is in `%USERPROFILE%\VMs`:
+Everything is in `%USERPROFILE%\VMs` unless you picked another data folder in [[Settings]]:
 
 ```
 VMs/

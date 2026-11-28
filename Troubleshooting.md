@@ -4,7 +4,7 @@ Start with the VM's **Log** tab. It shows QEMU's own output, which usually says 
 Windows Hypervisor Platform isn't on. See [[Installing]]. If it is on and you still get TCG, check that virtualization (AMD-V / Intel VT-x) is enabled in your BIOS.
 
 ## QEMU not found
-Install QEMU to `C:\Program Files\qemu` (see [[Installing]]) or copy its files into `%USERPROFILE%\VMs\qemu`, then restart the app. It doesn't look on PATH yet.
+Install QEMU to `C:\Program Files\qemu` (see [[Installing]]) or copy its files into `%USERPROFILE%\VMs\qemu`, then restart the app. If it's installed somewhere else, pick it in [[Settings]]. If you set a QEMU path there and moved or uninstalled that QEMU, fix or clear the path. It doesn't look on PATH yet.
 
 ## The VM boots the installer again after installing
 Turn off booting from the CD/DVD in Hardware, or clear the ISO.

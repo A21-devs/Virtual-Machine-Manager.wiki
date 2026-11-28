@@ -11,6 +11,7 @@
 - [[Port forwarding]]
 - [[Linked clones]]
 - [[Disk tools]]
+- [[Settings]]
 - [[Where files live]]
 
 **Help**
