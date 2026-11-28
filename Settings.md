@@ -8,7 +8,7 @@ Where everything lives: VM configs, disks, ISOs, logs and profile screenshots. I
 - **Files are not moved.** To take your VMs along, power them off, close the app, and move the `vms`, `disks`, `ISOs` and `profiles` folders yourself before restarting.
 - If the folder can't be reached at startup (an unplugged drive, say), the app uses the default folder for that run and tells you. Your setting stays as it was.
 
-Settings themselves are stored in `%APPDATA%\Virtual Machine Manager\settings.json`, not in the data folder, since they say where the data folder is.
+Settings themselves are stored in `settings.json` in the app's own folder under `%APPDATA%`, not in the data folder, since they say where the data folder is.
 
 ## QEMU
 Leave it empty and the app finds QEMU itself: first in the data folder's `qemu\` directory, then in `C:\Program Files\qemu`.
