@@ -14,6 +14,7 @@ Welcome to the **Virtual Machine Manager** wiki. It's a free app for running vir
 - [[Linked clones]]: copy a VM in seconds, or make a full independent copy
 - [[Disk tools]]: see what a disk really takes, grow it, or compact it
 - [[Settings]]: move the data folder, use a QEMU from somewhere else, and what closing the window does with VMs running
+- [[Keyboard shortcuts]]: the keys for New, Power on, Save and moving through the library
 - [[Where files live]]: the VMs folder, disks, logs, and backing things up
 
 ## Where it's going

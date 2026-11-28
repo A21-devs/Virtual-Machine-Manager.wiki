@@ -4,6 +4,11 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.4.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.4.0)** (November 2026)
+- Settings page: move the data folder, use a QEMU from anywhere (see [[Settings]])
+- Closing the window with VMs running asks first, and VMs can keep running in the tray (see [[Settings]])
+- Keyboard shortcuts (see [[Keyboard shortcuts]])
+
 **[0.3.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.3.0)** (November 2026)
 - New VM wizard with OS presets guessed from the ISO name (see [[Your first VM]])
 - Port forwarding with presets (see [[Port forwarding]])
@@ -28,9 +33,6 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 Committed and being built, roughly in this order. Each one links to its issue.
 
 - [#55](https://github.com/A21-devs/Virtual-Machine-Manager/issues/55) Click the live preview to bring the VM window to the front
-- [#14](https://github.com/A21-devs/Virtual-Machine-Manager/issues/14) Settings page: data folder and QEMU location
-- [#15](https://github.com/A21-devs/Virtual-Machine-Manager/issues/15) Tray icon, VMs keep running when the window closes
-- [#16](https://github.com/A21-devs/Virtual-Machine-Manager/issues/16) Keyboard shortcuts
 - [#17](https://github.com/A21-devs/Virtual-Machine-Manager/issues/17) Profiles of a powered-off VM (disk only, any guest)
 - [#18](https://github.com/A21-devs/Virtual-Machine-Manager/issues/18) Sound
 

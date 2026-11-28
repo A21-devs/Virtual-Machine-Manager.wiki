@@ -12,6 +12,7 @@
 - [[Linked clones]]
 - [[Disk tools]]
 - [[Settings]]
+- [[Keyboard shortcuts]]
 - [[Where files live]]
 
 **Help**
