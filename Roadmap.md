@@ -4,6 +4,10 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.5.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.5.0)** (November 2026)
+- Profiles of a powered-off VM: disk only, any guest (see [[Save state and profiles]])
+- Sound: Intel HD Audio through your PC's speakers (see [[Hardware settings]])
+
 **[0.4.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.4.0)** (November 2026)
 - Settings page: move the data folder, use a QEMU from anywhere (see [[Settings]])
 - Closing the window with VMs running asks first, and VMs can keep running in the tray (see [[Settings]])
@@ -33,8 +37,8 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 Committed and being built, roughly in this order. Each one links to its issue.
 
 - [#55](https://github.com/A21-devs/Virtual-Machine-Manager/issues/55) Click the live preview to bring the VM window to the front
-- [#17](https://github.com/A21-devs/Virtual-Machine-Manager/issues/17) Profiles of a powered-off VM (disk only, any guest)
-- [#18](https://github.com/A21-devs/Virtual-Machine-Manager/issues/18) Sound
+- [#97](https://github.com/A21-devs/Virtual-Machine-Manager/issues/97) Remember when a VM was put away with a hibernate save state
+- [#68](https://github.com/A21-devs/Virtual-Machine-Manager/issues/68) TPM and Secure Boot for Windows 11 guests
 
 Smaller fixes and polish are in the [open issues](https://github.com/A21-devs/Virtual-Machine-Manager/issues).
 
@@ -47,6 +51,7 @@ These would be good, but nobody is working on them yet. Help is welcome on any o
 - [#28](https://github.com/A21-devs/Virtual-Machine-Manager/issues/28) Guest setup for Fedora, Arch and btrfs
 - Code-signed installer, so SmartScreen stops warning
 - USB device passthrough
+- [#105](https://github.com/A21-devs/Virtual-Machine-Manager/issues/105) A microphone for the guest
 
 ## Won't do
 
