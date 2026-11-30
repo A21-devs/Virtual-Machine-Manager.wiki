@@ -10,7 +10,7 @@ If you skip this, VMs still run, but with plain emulation (TCG), which is many t
 
 ## 2. Install QEMU
 
-Download the 64-bit installer from [qemu.weilnetz.de/w64](https://qemu.weilnetz.de/w64/) and install it with the defaults. The app looks for QEMU in `%USERPROFILE%\VMs\qemu` first (if you'd rather keep a portable copy there), then in `C:\Program Files\qemu`. Installed it somewhere else? Pick its `qemu-system-x86_64.exe` in [[Settings]]. The status bar shows the version it found.
+Download the 64-bit installer from [qemu.weilnetz.de/w64](https://qemu.weilnetz.de/w64/) and install it with the defaults. The app looks for QEMU in `%USERPROFILE%\VMs\qemu` first (if you'd rather keep a portable copy there), then in `C:\Program Files\qemu`, then in every folder on your PATH, so a QEMU from scoop or MSYS2 is found without any setup. Installed it somewhere else? Pick its `qemu-system-x86_64.exe` in [[Settings]]. The status bar shows the version it found.
 
 ## 3. Install the app
 
