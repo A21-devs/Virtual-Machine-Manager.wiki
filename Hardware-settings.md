@@ -28,11 +28,14 @@ Hardware can only be changed while the VM is off. If you have unsaved edits, Pow
 | Network adapter | The virtual network card. virtio-net is fastest, e1000 works in almost every guest without drivers |
 | Port forwarding | Reach services in the guest from your PC, like SSH or RDP. Only with NAT. See [[Port forwarding]] |
 
-## Startup
+## Sound and startup
 | Setting | What it does |
 |---|---|
+| Sound | Adds an Intel HD Audio card to the VM, played through your PC's default output (DirectSound). Off by default. It's speakers only, the guest gets no microphone. Windows and most Linux desktops have the driver built in. Takes effect the next time the VM starts |
 | Start this VM automatically | Powers the VM on when the app opens. Several VMs marked this way start one after another, not all at once |
 | Resume its saved state if it has one | Only available with auto-start on. If the VM has a save state from **Save state**, it's restored instead of booting fresh, same as answering Resume on Power on. A guest that hibernated through the guest agent resumes on its own either way, see [[Save state and profiles]] |
+
+If a VM with Sound on won't start because QEMU can't open your PC's sound output (no output device, some Remote Desktop sessions), the error says so. Turn Sound off and it starts without audio.
 
 If a VM can't start (QEMU missing, disk gone), the app tells you once the window is up and carries on with the next one. The Summary tab shows a **Startup** row so you can see which VMs are set to start with the app.
 
