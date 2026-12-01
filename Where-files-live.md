@@ -10,6 +10,8 @@ VMs/
   logs/    QEMU output for each VM, named after it
 ```
 
+An ISO dropped on the window and copied into `ISOs` is written as `<name>.iso.vmm-copy` first and renamed when the copy is done. If the app is closed in the middle, the app deletes that file the next time it starts. Copies made by 0.3.0 to 0.5.0 used `<name>.iso.part` instead. Those aren't removed automatically (Firefox uses the same name for downloads), so delete any you find there by hand.
+
 Renaming a VM on the Hardware tab moves its log and profile details along with it. Removing a VM deletes its log too, but keeps the disk.
 
 The status bar shows the folder. Click it to open it in Explorer.
