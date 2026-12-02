@@ -29,7 +29,7 @@ Pick **full** when you want to move the copy to another PC, or keep it after del
 - **Profiles stay with the original.** The copy starts with none.
 - **Port forwards are copied to free host ports.** If the original forwards 2222 to SSH, the copy gets 2223, so both can run at the same time. Check the Hardware tab of the copy. See [[Port forwarding]].
 - **Auto-start is off for the copy**, even if it's on for the original.
-- While a clone is being made, the original can't be started or changed.
+- While a clone is being made, the original can't be started or changed. Its status and library row say **Cloning** until it's done.
 - **The guest doesn't know it was copied.** Both VMs have the same hostname, and Windows guests the same computer name and SID. Change the hostname in the copy if both will be on at once.
 
 See also [[Where files live]] and [[Hardware settings]].

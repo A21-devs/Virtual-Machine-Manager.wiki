@@ -18,7 +18,7 @@ Disks can only grow. Shrinking a disk under the guest's partitions would destroy
 ## Compact
 Deleting files inside the guest doesn't make the disk file smaller on its own. **Compact** rewrites the disk into a fresh file that leaves out the free space, and shows how big it was before and after.
 
-- It takes a while for big disks, about as long as copying the file. The VM can't be started until it's done.
+- It takes a while for big disks, about as long as copying the file. The VM can't be started until it's done. Meanwhile the status next to its name and its row in the library say **Compacting disk** (or **Growing disk**), and Power on and the other toolbar buttons wait for it.
 - It needs enough free space on your drive for a second copy of the used part of the disk.
 - Linux guests give back more space if you run `sudo fstrim -av` in the guest first.
 
