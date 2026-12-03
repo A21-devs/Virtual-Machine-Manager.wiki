@@ -22,6 +22,10 @@ If a QEMU path is set and that file later disappears, the app doesn't quietly sw
 - **Keep them running in the tray:** the window goes away, the VMs keep running. Click the tray icon to get the window back. On Windows 11 the icon may be behind the **^** next to the clock at first, drag it onto the taskbar to keep it visible.
 - **Shut them down and quit:** every guest gets the power button (like **Shut down**), paused ones are resumed first. The window goes to the tray while it waits. A guest that's still running after a minute gets a *Force off and quit* question.
 
-With no VMs running, closing the window just quits.
+With no VMs running, closing the window just quits, unless something is still working on a VM (a profile save, launch or delete, or a clone, compact or disk grow). Then it says which VM is busy and what quitting now would leave behind, and offers **Quit when it's done**, **Quit anyway** or **Cancel**. Waiting puts the window in the tray, and the tray menu has **Quit now** and **Don't quit** until the work is done. After that the usual question about running VMs still comes up, because a profile save starts the VM again. With *Keep them running in the tray* the work just keeps going in the tray.
 
-The tray icon's menu lists running VMs with **Shut down** and **Force off** for each, and **Quit**, which asks the same question when VMs are still running.
+The tray icon's menu lists running VMs with **Shut down** and **Force off** for each, and **Quit**, which asks the same questions as closing. While a VM has a profile save or delete going, its name says so (for example *Kali (saving profile)*) and **Shut down** is greyed out, since pressing the power button during the save could turn the hibernate into a plain shutdown. **Force off** stays, it's the way out of a save that's stuck.
+
+**Shut them down and quit** waits for a profile save to finish before pressing a VM's power button, and after a session save it also waits for the guest to be back up (its guest agent answering), so the press isn't lost while the guest is still resuming.
+
+Changing the data folder needs a restart, and the restart is refused while a VM is running or still has work going.
