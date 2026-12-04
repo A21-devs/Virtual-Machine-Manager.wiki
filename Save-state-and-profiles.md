@@ -14,7 +14,7 @@ QEMU's WHPX backend won't write a running guest's memory to disk. `savevm` is bu
 State blocked due to missing dirty memory tracking support
 ```
 
-So the app asks the guest to hibernate itself instead: it sends `guest-suspend-disk` to `qemu-guest-agent` inside the VM, the guest writes its own memory into its own swap and powers off, and the next **Power on** is an ordinary boot that the guest resumes from. Nothing is stored on your PC for this, the saved session lives in the guest's swap.
+So the app asks the guest to hibernate itself instead: it sends `guest-suspend-disk` to `qemu-guest-agent` inside the VM, the guest writes its own memory into its own swap and powers off, and the next **Power on** is an ordinary boot that the guest resumes from. The app adds nothing to the qcow2 for this, the way the TCG path below does: the saved session sits in the guest's own swap, inside its disk.
 
 That needs two things in the guest: the guest agent, and swap at least as big as its RAM. For Debian-based Linux guests the [[Guest setup for profiles]] command does both. A Windows guest needs the guest agent from [virtio-win](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/) and `powercfg /hibernate on` in an administrator prompt; the setup command doesn't cover Windows and that path hasn't been tested end to end yet ([#42](https://github.com/A21-devs/Virtual-Machine-Manager/issues/42)).
 
