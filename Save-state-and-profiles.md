@@ -4,7 +4,27 @@ There are two ways to keep your place in a VM.
 
 **Save state** in the toolbar closes the VM and remembers where it was. The next **Power on** brings it back instead of booting fresh.
 
-Under WHPX, QEMU can't save a running guest's memory itself, so the guest hibernates: it writes its memory to its own disk and turns off. Power on resumes from that. Linux guests need the [[Guest setup for profiles]] for this.
+How it does that depends on the acceleration the VM is running with, which the Summary tab shows.
+
+### With WHPX
+
+QEMU's WHPX backend won't write a running guest's memory to disk. `savevm` is built on QEMU's migration code, and migration under WHPX fails with:
+
+```
+State blocked due to missing dirty memory tracking support
+```
+
+So the app asks the guest to hibernate itself instead: it sends `guest-suspend-disk` to `qemu-guest-agent` inside the VM, the guest writes its own memory into its own swap and powers off, and the next **Power on** is an ordinary boot that the guest resumes from. Nothing is stored on your PC for this, the saved session lives in the guest's swap.
+
+That needs two things in the guest: the guest agent, and swap at least as big as its RAM. For Debian-based Linux guests the [[Guest setup for profiles]] command does both. A Windows guest needs the guest agent from [virtio-win](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/) and `powercfg /hibernate on` in an administrator prompt; the setup command doesn't cover Windows and that path hasn't been tested end to end yet ([#42](https://github.com/A21-devs/Virtual-Machine-Manager/issues/42)).
+
+If the guest has no agent yet, the app says so and offers the setup command instead of failing quietly.
+
+### Without WHPX (TCG)
+
+With plain emulation there is no such limit, so **Save state** is a `savevm` into the VM's own qcow2 file: RAM and disk together, under a snapshot called `vmm-quicksave`, and QEMU quits once it's written. Nothing is needed inside the guest.
+
+The next **Power on** starts QEMU with `-loadvm` and then deletes the snapshot, so a save state is used exactly once. Loading it a second time later would throw away everything written to the disk since, which is why it goes away as soon as it's used. The Summary tab says when a VM has one, and can discard it while the VM is off.
 
 ## Profiles
 
