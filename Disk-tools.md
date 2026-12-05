@@ -21,6 +21,7 @@ Deleting files inside the guest doesn't make the disk file smaller on its own. *
 - It takes a while for big disks, about as long as copying the file. The VM can't be started until it's done. Meanwhile the status next to its name and its row in the library say **Compacting disk** (or **Growing disk**), and Power on and the other toolbar buttons wait for it.
 - It needs enough free space on your drive for a second copy of the used part of the disk.
 - Linux guests give back more space if you run `sudo fstrim -av` in the guest first.
+- If the app quits or crashes in the middle, the disk itself is untouched. The half-written copy (`<disk>.compact.tmp`, next to the disk) is deleted the next time the app starts, also for a VM whose disk lives outside the VMs folder.
 
 ## When they're greyed out
 - **The VM is running.** Power it off first.
