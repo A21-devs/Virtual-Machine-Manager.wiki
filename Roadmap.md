@@ -4,6 +4,18 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.8.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.8.0)** (December 2026)
+- Shut down and quit can wait another minute for a slow guest, and says which VMs are already off (see [[Settings]])
+- A clone or compact cut off by a quit or crash is cleaned up or put right at the next start (see [[Linked clones]], [[Disk tools]])
+
+**[0.7.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.7.0)** (December 2026)
+- Quitting asks before cutting off a profile save or disk work, and can wait for it (see [[Settings]])
+- The toolbar, library and tray show what each VM is busy with
+
+**[0.6.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.6.0)** (December 2026)
+- Clearer, safer profile saves: no broken profile from a save that was forced off (see [[Save state and profiles]])
+- Half-copied ISOs are cleaned up at the next start
+
 **[0.5.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.5.0)** (November 2026)
 - Profiles of a powered-off VM: disk only, any guest (see [[Save state and profiles]])
 - Sound: Intel HD Audio through your PC's speakers (see [[Hardware settings]])
