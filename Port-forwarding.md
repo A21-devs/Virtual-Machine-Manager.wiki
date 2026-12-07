@@ -14,7 +14,7 @@ With NAT networking (the default) a VM can reach the internet, but nothing on yo
 
 4. Click **Save**, then power on.
 
-If a preset's port is already in your list, it takes the next free one (a second SSH row gets 2223). The **Summary** tab lists the forwards under Network.
+A preset starts on its usual port. If that port is already in your list, set up on another VM, taken by a program on your PC or reserved by Windows, it takes the next port up that's free (a second SSH row gets 2223, RDP with Remote Desktop turned on gets 3390). The **Summary** tab lists the forwards under Network.
 
 ## Things to know
 - **Only your PC can use them.** Forwards listen on 127.0.0.1, so other machines on your network can't connect to the VM through them.
