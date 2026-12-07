@@ -22,6 +22,7 @@ If a preset's port is already in your list, it takes the next free one (a second
 - **Each port on your PC can only be used once.** The same number on TCP and UDP is fine. Rows with a bad or repeated port show the problem in red and Save stays off until it's fixed.
 - **"In use on this PC right now"** (amber) means another program already has that port. You can still save, but the VM won't start while the port is taken. The usual one is RDP: if Remote Desktop is turned on in Windows, 3389 is taken, so use something like 13389 instead.
 - **"Reserved by Windows, pick another port"** (amber) means Windows keeps that port for itself. See below.
+- **"Kali also uses TCP 2222"** (grey) means another VM in your library forwards the same port. That's only a note: you can keep both, they just can't run at the same time. Pick a different port for one of them if you want to.
 - **Only with NAT.** With Network set to Disconnected the forwards stay in the list but aren't used.
 
 ## Ports reserved by Windows
