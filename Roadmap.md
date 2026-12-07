@@ -4,6 +4,10 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.10.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.10.0)** (December 2026)
+- Compact and full clones check the drive has room before they start (see [[Disk tools]], [[Linked clones]])
+- Port forwards point out other VMs on the same port, and presets start on a free one (see [[Port forwarding]])
+
 **[0.9.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.9.0)** (December 2026)
 - Port forwards on a port Windows reserves say so instead of "in use" (see [[Port forwarding]])
 - A linked clone that didn't happen is named at startup, and a failed one can't leave a VM on a blank disk (see [[Linked clones]])
