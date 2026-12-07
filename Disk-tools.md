@@ -19,7 +19,7 @@ Disks can only grow. Shrinking a disk under the guest's partitions would destroy
 Deleting files inside the guest doesn't make the disk file smaller on its own. **Compact** rewrites the disk into a fresh file that leaves out the free space, and shows how big it was before and after.
 
 - It takes a while for big disks, about as long as copying the file. The VM can't be started until it's done. Meanwhile the status next to its name and its row in the library say **Compacting disk** (or **Growing disk**), and Power on and the other toolbar buttons wait for it.
-- It needs enough free space on your drive for a second copy of the used part of the disk.
+- It needs enough free space on your drive for a second copy of the used part of the disk, plus about 0.5 GB so the drive is never filled up. Compact checks this before it starts and tells you how much it needs and how much there is.
 - Linux guests give back more space if you run `sudo fstrim -av` in the guest first.
 - If the app quits or crashes in the middle, the disk itself is untouched. The half-written copy (`<disk>.compact.tmp`, next to the disk) is deleted the next time the app starts, also for a VM whose disk lives outside the VMs folder.
 
@@ -30,3 +30,4 @@ Deleting files inside the guest doesn't make the disk file smaller on its own. *
 ## When they refuse
 - **"Delete this VM's profiles / save state first":** qemu-img can't resize a disk that has snapshots, and compacting would drop them. Launch or delete the profiles you don't need (see [[Save state and profiles]]).
 - **"This disk is a linked clone":** compacting it would copy the whole shared base into it, which makes it bigger, not smaller. Grow works.
+- **"Compacting needs about X GB free on D:":** the drive the disk is on doesn't have room for the copy. Free up space there, or move the VM to a bigger drive.
