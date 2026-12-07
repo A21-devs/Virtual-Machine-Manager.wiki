@@ -4,6 +4,11 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.9.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.9.0)** (December 2026)
+- Port forwards on a port Windows reserves say so instead of "in use" (see [[Port forwarding]])
+- A linked clone that didn't happen is named at startup, and a failed one can't leave a VM on a blank disk (see [[Linked clones]])
+- Don't quit after a profile save boots the VM back up
+
 **[0.8.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.8.0)** (December 2026)
 - Shut down and quit can wait another minute for a slow guest, and says which VMs are already off (see [[Settings]])
 - A clone or compact cut off by a quit or crash is cleaned up or put right at the next start (see [[Linked clones]], [[Disk tools]])
