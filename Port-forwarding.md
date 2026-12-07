@@ -43,6 +43,7 @@ net start winnat
 
 ## When it doesn't work
 - **"TCP port 2222 on this PC is already in use"** when powering on: another program or another running VM has it. Change the port on the Hardware tab, or close the other thing.
+- **"Kali is running and already forwards TCP port 2222"** when powering on: another VM in your library is running with the same forward. Power that one off, or give one of them a different host port.
 - **"TCP port 50010 is reserved by Windows"** when powering on: see [Ports reserved by Windows](#ports-reserved-by-windows) above.
 - **Connection refused or it hangs:** check the service is running in the guest and listening on the guest port (`ss -tlnp` on Linux).
 - **SSH says the host key changed:** you forwarded the same port to a different VM before. Remove the old line from `%USERPROFILE%\.ssh\known_hosts`, or give each VM its own host port.
