@@ -8,7 +8,7 @@ Download an installer image (Kali, Ubuntu, Linux Mint...) and put the `.iso` fil
 
 You can also drag an `.iso` from Explorer (your Downloads folder, a USB stick, anywhere) onto the app window. It asks what to do with it:
 
-- **Copy to ISOs folder**: makes a copy, so the VM keeps working if the original is moved or deleted. Big ISOs take a minute. If an ISO with the same name and size is already there, that one is used instead of copying again.
+- **Copy to ISOs folder**: makes a copy, so the VM keeps working if the original is moved or deleted. Big ISOs take a minute. If an ISO with the same name and size is already there, that one is used instead of copying again. The copy checks first that the drive with the ISOs folder has room for it plus about 0.5 GB, and if not it says how much it needs, so you can free up space or pick **Use it where it is** instead.
 - **Use it where it is**: no copy, the VM points at the file in its current place. If you move or delete it later, the VM shows the ISO as missing.
 
 Either way the new VM wizard opens with that ISO already picked, so you can skip ahead to the second step below.
