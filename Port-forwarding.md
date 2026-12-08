@@ -21,6 +21,7 @@ A preset starts on its usual port. If that port is already in your list, set up 
 - **The service has to be running in the guest.** Forwarding port 22 doesn't install SSH. On Debian or Ubuntu that's `sudo apt install openssh-server`. A guest firewall can still block it.
 - **Each port on your PC can only be used once.** The same number on TCP and UDP is fine. Rows with a bad or repeated port show the problem in red and Save stays off until it's fixed.
 - **"In use on this PC right now"** (amber) means another program already has that port. You can still save, but the VM won't start while the port is taken. The usual one is RDP: if Remote Desktop is turned on in Windows, 3389 is taken, so use something like 13389 instead.
+- **"Kali is running and has this port"** (amber) means another VM in your library is running with a forward on the same port. Power it off to free the port, or pick a different one.
 - **"Reserved by Windows, pick another port"** (amber) means Windows keeps that port for itself. See below.
 - **"Kali also uses TCP 2222"** (grey) means another VM in your library forwards the same port. That's only a note: you can keep both, they just can't run at the same time. Pick a different port for one of them if you want to.
 - **Only with NAT.** With Network set to Disconnected the forwards stay in the list but aren't used.
