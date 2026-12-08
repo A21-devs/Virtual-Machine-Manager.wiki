@@ -49,3 +49,5 @@ If the VM was put away with **Save state** under WHPX, its disk still holds the 
 ## How it's stored
 
 Profiles are qcow2 internal snapshots inside the VM's disk file, plus details and a screenshot in `VMs\profiles`. Deleting the disk deletes its profiles. Lots of profiles make the disk file bigger, so delete the ones you don't need.
+
+Saving a running VM (Save state, or a profile while it runs) can grow the disk file by up to the VM's memory. Before it starts, the app checks that the drive with the disk has at least half the VM's memory free plus about 0.5 GB, and if not it says how much it needs and saves nothing. A profile of a VM that is off doesn't need the room, it only marks the disk.

@@ -26,5 +26,8 @@ The guest didn't turn off after hibernating. Look at its window, it usually show
 
 Still stuck? [Open an issue](https://github.com/A21-devs/Virtual-Machine-Manager/issues/new) and paste the Log tab's contents.
 
+## "Saving the running session needs about X GB free"
+The drive with the VM's disk is too full for a save of the running VM. Nothing was saved and the VM keeps running. Free up space on that drive, or power the VM off and take a profile then. That one only keeps the disk, not what was open, but needs almost no room.
+
 ## Reporting a bug
 Open an issue with the bug report form. It asks for the app version and the QEMU version, both are at the left of the status bar (for example `v0.5.0` and `QEMU 11.1.0`). The VM's Log tab has QEMU's own output, paste the end of it if a VM won't start.
