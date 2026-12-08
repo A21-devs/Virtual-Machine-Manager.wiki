@@ -4,6 +4,11 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.11.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.11.0)** (December 2026)
+- ISO copies and saves of a running VM check the drive has room first (see [[Your first VM]], [[Save state and profiles]])
+- The port forward editor names the running VM that has a port (see [[Port forwarding]])
+- A VM whose disk isn't back after a failed linked clone can't be powered on and says why, with Show in folder at startup (see [[Linked clones]])
+
 **[0.10.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.10.0)** (December 2026)
 - Compact and full clones check the drive has room before they start (see [[Disk tools]], [[Linked clones]])
 - Port forwards point out other VMs on the same port, and presets start on a free one (see [[Port forwarding]])
