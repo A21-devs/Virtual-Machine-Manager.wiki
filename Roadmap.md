@@ -4,6 +4,10 @@ Want something that isn't here? Post it in [Discussions > Ideas](https://github.
 
 ## Shipped
 
+**[0.12.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.12.0)** (December 2026)
+- **Save anyway** when the free space check refuses a save of a running VM (see [[Save state and profiles]])
+- Show in folder in the clone dialog when a linked clone can't put the disk back, and profiles and Clone say why a VM in that state is blocked (see [[Linked clones]])
+
 **[0.11.0](https://github.com/A21-devs/Virtual-Machine-Manager/releases/tag/v0.11.0)** (December 2026)
 - ISO copies and saves of a running VM check the drive has room first (see [[Your first VM]], [[Save state and profiles]])
 - The port forward editor names the running VM that has a port (see [[Port forwarding]])
