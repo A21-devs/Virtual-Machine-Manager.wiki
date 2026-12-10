@@ -53,3 +53,5 @@ Profiles are qcow2 internal snapshots inside the VM's disk file, plus details an
 Saving a running VM (Save state, or a profile while it runs) can grow the disk file by up to the VM's memory. Before it starts, the app checks that the drive with the disk has at least half the VM's memory free plus about 0.5 GB, and if not it says how much it needs and saves nothing. A profile of a VM that is off doesn't need the room, it only marks the disk.
 
 The check is an estimate and can be too strict. A guest that has hibernated before (or a Windows guest whose `hiberfil.sys` is already written) mostly writes into space the disk file already has, so it barely grows. When you know that's the case, click **Save anyway** on the message and the save runs without the check. If the drive does fill up partway, the save can't be resumed, so free up space instead when you can.
+
+**Save anyway** only stays on the message while the VM is in the state it was refused in. If the VM is turned off, paused or restarted after that, the button goes away and the message says so. Save again to get a fresh check.

@@ -1,5 +1,7 @@
 The **Disk file** row on a VM's **Hardware** tab shows how much space its disk takes and has two tools: **Grow disk** and **Compact**. It shows up once the VM has been powered on at least once, since that's when the disk file is made.
 
+After a [[linked clone|Linked clones]] that failed and couldn't move the original disk back, the row says in amber that Grow and Compact aren't possible until the disk is back in place, and both are refused until then. Restarting the app moves it back.
+
 ## What the numbers mean
 VM disks are *thin*: a 64 GB disk starts out as a tiny file and only gets bigger as the guest writes to it. The bar shows how much of the full size is really used on your PC, for example "18.2 GB on this PC · up to 64 GB".
 
