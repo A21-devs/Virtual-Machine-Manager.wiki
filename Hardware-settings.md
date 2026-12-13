@@ -15,7 +15,7 @@ Hardware can only be changed while the VM is off. If you have unsaved edits, Pow
 ## Storage
 | Setting | Advice |
 |---|---|
-| Disk size | Only used when the disk file is first created. It's a qcow2 file that grows as needed |
+| Disk size | Only used when the disk file is first created. It's a qcow2 file that grows as needed. Once the file exists the field is locked and shows the disk's real size: use **Grow** under Disk file to make it bigger. The Summary tab reads the size from the file too |
 | Disk controller | **VirtIO** is fastest. Keep **IDE** for a guest that was installed on IDE, switching can stop it from booting. Windows needs VirtIO drivers to use a VirtIO disk |
 | CD/DVD | An ISO from your ISOs folder, and whether to boot from it first |
 
