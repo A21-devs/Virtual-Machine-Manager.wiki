@@ -45,3 +45,12 @@ If a VM can't start (QEMU missing, disk gone), the app tells you once the window
 | Firmware | BIOS or UEFI. Windows 11 needs UEFI. Don't switch it after installing |
 | Acceleration | Auto uses WHPX when it's available and falls back to TCG. Force TCG only to work around a guest that crashes under WHPX |
 | Extra QEMU arguments | Added to the end of the QEMU command line, for things the form doesn't cover |
+
+### Extra QEMU arguments
+Arguments are split at spaces. Put anything with a space in it in double quotes, and the quotes can start in the middle of an option:
+
+```
+-drive file="C:\My VMs\data.qcow2",if=virtio
+```
+
+For a quote QEMU should see itself (kernel parameters in `-append`, for example), write `\"`. Any other backslash is kept as it is, so Windows paths need no escaping. A quote that's never closed shows a message under the field and Save stays off until it's fixed.
