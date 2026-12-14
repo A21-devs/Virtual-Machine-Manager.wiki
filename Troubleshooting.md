@@ -24,6 +24,12 @@ The guest setup hasn't been done, or the VM wasn't restarted after it. See [[Gue
 ## A profile save "did not finish saving within 5 minutes"
 The guest didn't turn off after hibernating. Look at its window, it usually shows why (often not enough swap).
 
+## Save state says the VM "didn't finish saving"
+Same thing from the toolbar: the guest took the hibernate request but was still running 5 minutes later. It keeps running and Save state can be tried again. Inside the guest, `journalctl -b -u systemd-hibernate.service` says why it didn't hibernate. If the guest does turn itself off later, the save went through after all and Power on resumes it.
+
+## Save state says the save was interrupted
+The VM was turned off (Force off, or QEMU's window closed) while the guest was still writing its hibernation image. The guest throws a half-written image away, so the next Power on is a normal boot.
+
 Still stuck? [Open an issue](https://github.com/A21-devs/Virtual-Machine-Manager/issues/new) and paste the Log tab's contents.
 
 ## "Saving the running session needs about X GB free"
