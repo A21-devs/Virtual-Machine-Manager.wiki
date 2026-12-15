@@ -20,6 +20,8 @@ That needs two things in the guest: the guest agent, and swap at least as big as
 
 If the guest has no agent yet, the app says so and offers the setup command instead of failing quietly.
 
+Once the guest has hibernated, the app remembers it until the VM runs again. The Summary tab shows a **Saved session** row while it's off, and the Hardware tab warns before you change processor cores, memory, the disk controller, firmware, the network card or the display adapter: a guest that wakes up on different hardware often fails to resume, and the session is lost. Save asks before it saves such a change. To keep the session, power the VM on, let it resume, and shut it down from inside first.
+
 ### Without WHPX (TCG)
 
 With plain emulation there is no such limit, so **Save state** is a `savevm` into the VM's own qcow2 file: RAM and disk together, under a snapshot called `vmm-quicksave`, and QEMU quits once it's written. Nothing is needed inside the guest.
@@ -40,7 +42,7 @@ Launching or deleting a profile works the same way: the other buttons wait, and 
 
 **Profiles of a VM that's off:** if the VM is off when you click **Save profile**, only the disk is snapshotted (`qemu-img snapshot -c`). That takes a second, needs nothing installed in the guest and works with Windows too. It shows up as "disk only, boots fresh": launching it rolls the disk back and starts the VM from a normal boot. Good for "clean install" or "before I tried this driver" points.
 
-If the VM was put away with **Save state** under WHPX, its disk still holds the hibernated session, so a profile taken then resumes that session even though it's listed as disk only ([#97](https://github.com/A21-devs/Virtual-Machine-Manager/issues/97)).
+If the VM was put away with **Save state** under WHPX, its disk still holds the hibernated session, so a profile taken then keeps that session: it's listed as "everything that was open", and launching it resumes it.
 
 **Going back:** click **Launch** on a profile. If the VM is on, the app asks first, turns it off, rolls the disk back to the profile and starts it. Anything not saved in a profile is lost, so take a profile first if you want to keep the current state too.
 

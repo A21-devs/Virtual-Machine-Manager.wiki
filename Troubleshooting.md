@@ -35,5 +35,8 @@ Still stuck? [Open an issue](https://github.com/A21-devs/Virtual-Machine-Manager
 ## "Saving the running session needs about X GB free"
 The drive with the VM's disk is too full for a save of the running VM. Nothing was saved and the VM keeps running. Free up space on that drive, or power the VM off and take a profile then. That one only keeps the disk, not what was open, but needs almost no room.
 
+## An ISO copied into the ISOs folder takes a few seconds to show up
+While Explorer is still copying a file into the ISOs folder, the app leaves it out of the list, so a half-copied ISO can't be picked. It shows up about 10 seconds after the copy is done. A copy that stalls for longer than that (a slow USB stick, a network share) can show up early, so wait for Explorer to finish before you boot from it. Dropping the ISO on the app's window doesn't have this problem, the app copies it under a temporary name.
+
 ## Reporting a bug
 Open an issue with the bug report form. It asks for the app version and the QEMU version, both are at the left of the status bar (for example `v0.5.0` and `QEMU 11.1.0`). The VM's Log tab has QEMU's own output, paste the end of it if a VM won't start.
