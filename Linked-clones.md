@@ -28,6 +28,7 @@ Pick **full** when you want to move the copy to another PC, or keep it after del
 - **A linked clone of a VM with profiles is refused.** The profiles live inside the disk and would get stuck in the read-only base. Delete them or make a full clone. Same for a save state made without Hyper-V acceleration (TCG).
 - **A full clone checks for room first.** It needs free space on the drive with your VMs folder for a copy of the used part of the disk, plus about 0.5 GB. If there isn't enough it says how much it needs before it starts. A full clone of a linked clone also copies its base, so it needs room for both.
 - **Profiles stay with the original.** The copy starts with none.
+- **A clone of a hibernated VM gets its saved session.** If the original was put away with **Save state** and the guest hibernated, the copy's disk holds that session too, so its first power on resumes what was open. The clone dialog says so, and the copy's Summary tab shows the saved session like the original's. Change memory or cores on the copy only after that first boot, or the resume can fail. See [[Save state and profiles]].
 - **Port forwards are copied to free host ports.** If the original forwards 2222 to SSH, the copy gets 2223, so both can run at the same time. Check the Hardware tab of the copy. See [[Port forwarding]].
 - **Auto-start is off for the copy**, even if it's on for the original.
 - While a clone is being made, the original can't be started or changed. Its status and library row say **Cloning** until it's done.
