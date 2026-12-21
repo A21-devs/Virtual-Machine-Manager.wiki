@@ -20,7 +20,7 @@ That needs two things in the guest: the guest agent, and swap at least as big as
 
 If the guest has no agent yet, the app says so and offers the setup command instead of failing quietly.
 
-Once the guest has hibernated, the app remembers it until the VM runs again. The Summary tab shows a **Saved session** row while it's off, and the Hardware tab warns before you change processor cores, memory, the disk controller, firmware, the network card or the display adapter: a guest that wakes up on different hardware often fails to resume, and the session is lost. Save asks before it saves such a change. To keep the session, power the VM on, let it resume, and shut it down from inside first.
+Once the guest has hibernated, the app remembers when, and with what hardware, until the VM runs again. The Summary tab shows a **Saved session** row while it's off, with the date it hibernated (a clone keeps its original's date, since the session on its disk is from then). The Hardware tab warns before you change processor cores, memory, the disk controller, firmware, the network card or the display adapter from what the guest hibernated with: a guest that wakes up on different hardware often fails to resume, and the session is lost. Save asks before it saves such a change. If you save one anyway, the warning stays and the Saved session row turns amber, until you change it back. To keep the session, power the VM on, let it resume, and shut it down from inside first.
 
 ### Without WHPX (TCG)
 
